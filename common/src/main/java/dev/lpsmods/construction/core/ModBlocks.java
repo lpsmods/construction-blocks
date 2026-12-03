@@ -1,18 +1,17 @@
 package dev.lpsmods.construction.core;
 
-import dev.lpsmods.construction.Constants;
-import net.minecraft.core.Registry;
-import net.minecraft.core.registries.BuiltInRegistries;
-import net.minecraft.resources.ResourceLocation;
+import com.mrcrayfish.framework.api.registry.RegistryContainer;
+import com.mrcrayfish.framework.api.registry.RegistryEntry;
 import net.minecraft.world.level.block.Block;
+import net.minecraft.world.level.block.SoundType;
+import net.minecraft.world.level.block.state.BlockBehaviour;
+import net.minecraft.world.level.block.state.properties.NoteBlockInstrument;
 
+@RegistryContainer
 public class ModBlocks {
-
-    private static Block registerBlock (String name, Block block) {
-        return Registry.register(BuiltInRegistries.BLOCK, ResourceLocation.fromNamespaceAndPath(Constants.MOD_ID, name), block);
+    private static RegistryEntry<Block> createBlockItem(String name) {
+        return RegistryEntry.blockWithItem(ModUtils.id(name), () -> new Block(BlockBehaviour.Properties.of().instrument(NoteBlockInstrument.HAT).strength(0.3f).sound(SoundType.WOOD)));
     }
-
-    public static void init() {}
 
     static {}
 }

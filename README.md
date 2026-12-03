@@ -11,15 +11,8 @@ Are you a builder? this mod has TONS of blocks. and adds some items that are van
 
 | Key       | Value                 |
 | --------- |-----------------------|
-| slug      | `poses`               |
+| slug      | `lpsm_cb`             |
 | namespace | `construction-blocks` |
-
-## Loaders
-
-- Bedrock
-- Fabric
-- Forge
-- NeoForge
 
 ## LINKS
 
