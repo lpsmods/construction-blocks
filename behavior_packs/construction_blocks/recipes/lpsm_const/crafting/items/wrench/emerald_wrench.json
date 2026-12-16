@@ -1,0 +1,23 @@
+{
+  "format_version": "1.17.1",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "lpsm_const:emerald_wrench"
+    },
+    "tags": ["crafting_table"],
+    "pattern": [" # ", " ##", "/  "],
+    "key": {
+      "#": {
+        "item": "minecraft:emerald"
+      },
+      "/": {
+        "item": "lpsm_const:stick_emerald"
+      }
+    },
+    "result": [
+      {
+        "item": "lpsm_const:wrench"
+      }
+    ]
+  }
+}

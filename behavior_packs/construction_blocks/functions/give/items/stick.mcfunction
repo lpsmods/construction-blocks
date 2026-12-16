@@ -1,7 +1,7 @@
-give @p const:stick_diamond
-give @p const:stick_emerald
-give @p const:stick_golden
-give @p const:stick_iron
-give @p const:stick_netherite
-give @p const:stick_ruby
-give @p const:copper_stick
+give @p lpsm_const:stick_diamond
+give @p lpsm_const:stick_emerald
+give @p lpsm_const:stick_golden
+give @p lpsm_const:stick_iron
+give @p lpsm_const:stick_netherite
+give @p lpsm_const:stick_ruby
+give @p lpsm_const:copper_stick

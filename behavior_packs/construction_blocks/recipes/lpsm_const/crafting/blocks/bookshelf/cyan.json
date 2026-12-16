@@ -1,0 +1,19 @@
+{
+  "format_version": "1.17.1",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "lpsm_const:cyan_bookshelf"
+    },
+    "tags": ["crafting_table"],
+    "pattern": ["PPP", "BBB", "PPP"],
+    "key": {
+      "P": {
+        "item": "lpsm_const:cyan_planks"
+      },
+      "B": {
+        "item": "minecraft:book"
+      }
+    },
+    "result": "lpsm_const:cyan_bookshelf"
+  }
+}

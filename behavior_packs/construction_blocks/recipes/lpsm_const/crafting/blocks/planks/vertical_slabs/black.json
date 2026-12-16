@@ -1,0 +1,20 @@
+{
+  "format_version": "1.17.1",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "lpsm_const:black_plank_vertical_slab"
+    },
+    "tags": ["crafting_table"],
+    "group": "dye_block",
+    "pattern": ["#", "#", "#"],
+    "key": {
+      "#": {
+        "item": "lpsm_const:black_planks"
+      }
+    },
+    "result": {
+      "item": "lpsm_const:black_plank_vertical_slab",
+      "count": 6
+    }
+  }
+}

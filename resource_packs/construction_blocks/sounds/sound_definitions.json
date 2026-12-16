@@ -3,7 +3,7 @@
   "sound_definitions": {
     "strip": {
       "category": "neutral",
-      "sounds": ["sounds/item/axe/strip1", "sounds/item/axe/strip2", "sounds/item/axe/strip3", "sounds/item/axe/strip4"]
+      "sounds": ["sounds/lpsm_const/item/axe/strip1", "sounds/lpsm_const/item/axe/strip2", "sounds/lpsm_const/item/axe/strip3", "sounds/lpsm_const/item/axe/strip4"]
     }
   }
 }

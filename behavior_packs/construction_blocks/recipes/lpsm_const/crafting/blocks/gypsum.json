@@ -1,0 +1,20 @@
+{
+  "format_version": "1.17.1",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "lpsm_const:craft/block/gypsum"
+    },
+    "tags": ["crafting_table"],
+    "pattern": ["##", "##"],
+    "key": {
+      "#": {
+        "item": "lpsm_const:gypsum_dust"
+      }
+    },
+    "result": [
+      {
+        "item": "lpsm_const:gypsum"
+      }
+    ]
+  }
+}

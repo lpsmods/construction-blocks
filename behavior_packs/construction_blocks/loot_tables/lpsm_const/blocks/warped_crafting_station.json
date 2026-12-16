@@ -1,0 +1,14 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "item",
+          "name": "lpsm_const:warped_crafting_station",
+          "weight": 1
+        }
+      ]
+    }
+  ]
+}

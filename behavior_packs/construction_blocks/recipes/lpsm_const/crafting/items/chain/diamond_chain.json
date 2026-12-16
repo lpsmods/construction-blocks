@@ -1,0 +1,23 @@
+{
+  "format_version": "1.17.1",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "lpsm_const:diamond_chain_item"
+    },
+    "tags": ["crafting_table"],
+    "pattern": ["/", "#", "/"],
+    "key": {
+      "#": {
+        "item": "minecraft:diamond"
+      },
+      "/": {
+        "item": "lpsm_const:nugget_diamond"
+      }
+    },
+    "result": [
+      {
+        "item": "lpsm_const:diamond_chain_item"
+      }
+    ]
+  }
+}

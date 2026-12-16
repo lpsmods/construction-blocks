@@ -1,0 +1,20 @@
+{
+  "format_version": "1.17.1",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "lpsm_const:light_blue_plank_stairs"
+    },
+    "tags": ["crafting_table"],
+    "group": "dye_block",
+    "pattern": ["#", "##", "###"],
+    "key": {
+      "#": {
+        "item": "lpsm_const:light_blue_planks"
+      }
+    },
+    "result": {
+      "item": "lpsm_const:light_blue_plank_stairs",
+      "count": 4
+    }
+  }
+}

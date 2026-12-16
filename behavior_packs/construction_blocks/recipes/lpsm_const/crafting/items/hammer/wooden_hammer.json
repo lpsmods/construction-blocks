@@ -1,0 +1,23 @@
+{
+  "format_version": "1.17.1",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "lpsm_const:wooden_hammer"
+    },
+    "tags": ["crafting_table"],
+    "pattern": ["###", "#S ", " S "],
+    "key": {
+      "#": {
+        "item": "minecraft:planks"
+      },
+      "S": {
+        "item": "minecraft:stick"
+      }
+    },
+    "result": [
+      {
+        "item": "lpsm_const:hammer_wooden"
+      }
+    ]
+  }
+}

@@ -1,0 +1,31 @@
+{
+  "format_version": "1.17.1",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "lpsm_const:craft/block/celingtile"
+    },
+    "tags": ["crafting_table"],
+    "pattern": ["###", "#WA", "AAA"],
+    "key": {
+      "#": {
+        "item": "minecraft:paper"
+      },
+      "A": {
+        "item": "lpsm_const:gypsum_dust"
+      },
+      "W": {
+        "item": "minecraft:bucket",
+        "data": 8
+      }
+    },
+    "result": [
+      {
+        "item": "lpsm_const:celingtile"
+      },
+      {
+        "item": "minecraft:bucket",
+        "data": 0
+      }
+    ]
+  }
+}

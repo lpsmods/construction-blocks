@@ -270,7 +270,7 @@
               ],
               "gives": [
                 {
-                  "item": "const:globe_banner_pattern",
+                  "item": "lpsm_const:globe_banner_pattern",
                   "quantity": 1
                 }
               ],

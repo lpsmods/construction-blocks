@@ -1,0 +1,19 @@
+{
+  "format_version": "1.17.1",
+  "minecraft:recipe_shapeless": {
+    "description": {
+      "identifier": "lpsm_const:lime_celingtile_stairs_from_lime_celingtile"
+    },
+    "tags": ["stonecutter"],
+    "ingredients": [
+      {
+        "item": "lpsm_const:celingtile_lime"
+      }
+    ],
+    "result": [
+      {
+        "item": "lpsm_const:lime_celingtile_stairs"
+      }
+    ]
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "format_version": "1.13.0",
+  "minecraft:ore_feature": {
+    "description": {
+      "identifier": "lpsm_const:gypsum_feature"
+    },
+    "count": 33,
+    "replace_rules": [
+      {
+        "places_block": "lpsm_const:gypsum",
+        "may_replace": ["minecraft:stone"]
+      }
+    ]
+  }
+}

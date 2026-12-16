@@ -1,0 +1,28 @@
+{
+  "format_version": "1.17.1",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "lpsm_const:white_planks"
+    },
+    "tags": ["crafting_table"],
+    "pattern": ["###", "#P#", "###"],
+    "key": {
+      "#": {
+        "item": "minecraft:planks"
+      },
+      "P": {
+        "item": "lpsm_const:paint_roller_white"
+      }
+    },
+    "result": [
+      {
+        "item": "lpsm_const:white_planks",
+        "count": 8
+      },
+      {
+        "item": "lpsm_const:paint_roller_white",
+        "count": 1
+      }
+    ]
+  }
+}

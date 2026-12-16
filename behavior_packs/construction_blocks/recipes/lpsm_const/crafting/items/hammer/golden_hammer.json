@@ -1,0 +1,23 @@
+{
+  "format_version": "1.17.1",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "lpsm_const:golden_hammer"
+    },
+    "tags": ["crafting_table"],
+    "pattern": ["###", "#S ", " S "],
+    "key": {
+      "#": {
+        "item": "minecraft:gold_ingot"
+      },
+      "S": {
+        "item": "lpsm_const:stick_golden"
+      }
+    },
+    "result": [
+      {
+        "item": "lpsm_const:hammer_golden"
+      }
+    ]
+  }
+}

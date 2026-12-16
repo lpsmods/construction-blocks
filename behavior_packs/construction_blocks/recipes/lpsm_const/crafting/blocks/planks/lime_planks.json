@@ -1,0 +1,28 @@
+{
+  "format_version": "1.17.1",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "lpsm_const:lime_planks"
+    },
+    "tags": ["crafting_table"],
+    "pattern": ["###", "#P#", "###"],
+    "key": {
+      "#": {
+        "item": "minecraft:planks"
+      },
+      "P": {
+        "item": "lpsm_const:paint_roller_lime"
+      }
+    },
+    "result": [
+      {
+        "item": "lpsm_const:lime_planks",
+        "count": 8
+      },
+      {
+        "item": "lpsm_const:paint_roller_lime",
+        "count": 1
+      }
+    ]
+  }
+}

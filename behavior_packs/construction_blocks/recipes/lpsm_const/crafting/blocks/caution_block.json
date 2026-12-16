@@ -1,0 +1,25 @@
+{
+  "format_version": "1.17.1",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "lpsm_const:craft/block/caution_block"
+    },
+    "tags": ["crafting_table"],
+    "pattern": ["#A#", "A#A", "#A#"],
+    "key": {
+      "#": {
+        "item": "minecraft:concrete",
+        "data": 4
+      },
+      "A": {
+        "item": "minecraft:concrete",
+        "data": 15
+      }
+    },
+    "result": [
+      {
+        "item": "lpsm_const:caution_block"
+      }
+    ]
+  }
+}

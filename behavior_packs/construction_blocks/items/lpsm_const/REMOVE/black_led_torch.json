@@ -1,0 +1,20 @@
+{
+  "format_version": "1.16.100",
+  "minecraft:item": {
+    "description": {
+      "identifier": "lpsm_const:item.black_led_torch",
+      "category": "Items"
+    },
+    "components": {
+      "minecraft:display_name": {
+        "value": "item.lpsm_const:black_led_torch"
+      },
+      "minecraft:block_placer": {
+        "block": "lpsm_const:black_led_torch"
+      },
+      "minecraft:icon": {
+        "texture": "lpsm_const:black_led_torch"
+      }
+    }
+  }
+}

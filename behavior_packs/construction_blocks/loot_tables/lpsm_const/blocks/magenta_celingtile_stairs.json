@@ -1,0 +1,14 @@
+{
+  "pools": [
+    {
+      "rolls": 1,
+      "entries": [
+        {
+          "type": "item",
+          "name": "lpsm_const:magenta_celingtile_stairs",
+          "weight": 1
+        }
+      ]
+    }
+  ]
+}

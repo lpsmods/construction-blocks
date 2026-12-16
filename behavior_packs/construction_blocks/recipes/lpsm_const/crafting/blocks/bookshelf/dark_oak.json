@@ -1,0 +1,23 @@
+{
+  "format_version": "1.17.1",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "lpsm_const:bookshelf_dark_oak"
+    },
+    "tags": ["crafting_table"],
+    "group": "bookshelf",
+    "pattern": ["###", "BBB", "###"],
+    "key": {
+      "#": {
+        "item": "minecraft:planks",
+        "data": 5
+      },
+      "B": {
+        "item": "minecraft:book"
+      }
+    },
+    "result": {
+      "item": "lpsm_const:bookshelf_dark_oak"
+    }
+  }
+}

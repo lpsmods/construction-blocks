@@ -1,0 +1,22 @@
+{
+  "format_version": "1.17.1",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "lpsm_const:oak_chain_item"
+    },
+    "tags": ["crafting_table"],
+    "pattern": ["/", "#", "/"],
+    "key": {
+      "#": {
+        "item": "minecraft:planks",
+        "data": 0
+      },
+      "/": {
+        "item": "minecraft:stick"
+      }
+    },
+    "result": {
+      "item": "lpsm_const:oak_chain_item"
+    }
+  }
+}

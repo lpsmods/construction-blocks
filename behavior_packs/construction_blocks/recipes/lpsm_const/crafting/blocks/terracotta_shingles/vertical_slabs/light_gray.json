@@ -1,0 +1,19 @@
+{
+  "format_version": "1.17.1",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "lpsm_const:light_gray_terracotta_shingle_vertical_slab"
+    },
+    "tags": ["crafting_table"],
+    "pattern": ["#", "#", "#"],
+    "key": {
+      "#": {
+        "item": "lpsm_const:light_gray_terracotta_shingles"
+      }
+    },
+    "result": {
+      "item": "lpsm_const:light_gray_terracotta_shingle_vertical_slab",
+      "count": 6
+    }
+  }
+}

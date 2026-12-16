@@ -1,0 +1,23 @@
+{
+  "format_version": "1.17.1",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "lpsm_const:emerald_stick"
+    },
+    "tags": ["crafting_table"],
+    "pattern": [" # ", "#S#", " # "],
+    "key": {
+      "#": {
+        "item": "lpsm_const:nugget_emerald"
+      },
+      "S": {
+        "item": "minecraft:stick"
+      }
+    },
+    "result": [
+      {
+        "item": "lpsm_const:stick_emerald"
+      }
+    ]
+  }
+}

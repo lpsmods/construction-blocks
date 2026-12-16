@@ -1,0 +1,21 @@
+{
+  "format_version": "1.17.1",
+  "minecraft:recipe_shapeless": {
+    "description": {
+      "identifier": "lpsm_const:white_paper"
+    },
+    "tags": ["crafting_table"],
+    "ingredients": [
+      {
+        "item": "minecraft:dye",
+        "data": 19
+      },
+      {
+        "item": "minecraft:paper"
+      }
+    ],
+    "result": {
+      "item": "lpsm_const:paper_white"
+    }
+  }
+}

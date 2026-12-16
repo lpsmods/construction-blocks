@@ -1,0 +1,23 @@
+{
+  "format_version": "1.17.1",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "lpsm_const:stone_hammer"
+    },
+    "tags": ["crafting_table"],
+    "pattern": ["###", "#S ", " S "],
+    "key": {
+      "#": {
+        "item": "minecraft:stone"
+      },
+      "S": {
+        "item": "minecraft:stick"
+      }
+    },
+    "result": [
+      {
+        "item": "lpsm_const:hammer_stone"
+      }
+    ]
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "format_version": "1.17.1",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "lpsm_const:light_gray_plank_stairs"
+    },
+    "tags": ["crafting_table"],
+    "pattern": ["#", "##", "###"],
+    "key": {
+      "#": {
+        "item": "lpsm_const:light_gray_planks"
+      }
+    },
+    "result": {
+      "item": "lpsm_const:light_gray_plank_stairs",
+      "count": 4
+    }
+  }
+}

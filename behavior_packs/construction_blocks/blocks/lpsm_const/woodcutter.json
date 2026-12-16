@@ -1,0 +1,90 @@
+{
+  "format_version": "1.17.3",
+  "minecraft:block": {
+    "description": {
+      "identifier": "lpsm_const:woodcutter",
+      "properties": {
+        "lpsm_const:direction": [2, 3, 4, 5, 6]
+      }
+    },
+    "components": {
+      "tag:stone": {},
+      "minecraft:loot": "loot_tables/lpsm_const/blocks/woodcutter.json",
+      "minecraft:destroy_time": 0.5,
+      "minecraft:explosion_resistance": 0.5,
+      "minecraft:on_player_placing": {
+        "event": "lpsm_const:place_direction"
+      },
+      "minecraft:crafting_table": {
+        "crafting_tags": ["woodcutter"],
+        "custom_description": "container.woodcutter",
+        "grid_size": 3
+      },
+      "minecraft:pick_collision": {
+        "origin": [-8, 0, -8],
+        "size": [16, 9, 16]
+      },
+      "minecraft:entity_collision": {
+        "origin": [-8, 0, -8],
+        "size": [16, 9, 16]
+      },
+      "minecraft:on_interact": {
+        "event": "lpsm_const:message"
+      },
+      "minecraft:geometry": "geometry.block.woodcutter",
+      "minecraft:material_instances": {
+        "up": {
+          "texture": "lpsm_const:woodcutter_top"
+        },
+        "down": {
+          "texture": "lpsm_const:woodcutter_bottom"
+        },
+        "*": {
+          "texture": "lpsm_const:woodcutter_side"
+        }
+      }
+    },
+    "permutations": [
+      {
+        "name": "direction=north",
+        "condition": "q.block_property('lpsm_const:direction') == 2",
+        "components": {
+          "minecraft:rotation": [0, 0, 0]
+        }
+      },
+      {
+        "name": "direction=south",
+        "condition": "q.block_property('lpsm_const:direction') == 3",
+        "components": {
+          "minecraft:rotation": [0, 180, 0]
+        }
+      },
+      {
+        "name": "direction=west",
+        "condition": "q.block_property('lpsm_const:direction') == 4",
+        "components": {
+          "minecraft:rotation": [0, 90, 0]
+        }
+      },
+      {
+        "name": "direction=east",
+        "condition": "q.block_property('lpsm_const:direction') == 5",
+        "components": {
+          "minecraft:rotation": [0, -90, 0]
+        }
+      }
+    ],
+    "events": {
+      "lpsm_const:place_direction": {
+        "set_block_property": {
+          "lpsm_const:direction": "(q.cardinal_facing_2d)"
+        }
+      },
+      "lpsm_const:message": {
+        "run_command": {
+          "command": "say This block is experimental, It may not stay inside the addon."
+        }
+      }
+    }
+  }
+}

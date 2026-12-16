@@ -1,0 +1,24 @@
+{
+  "format_version": "1.16.100",
+  "minecraft:item": {
+    "description": {
+      "identifier": "lpsm_const:acacia_chain_item",
+      "category": "Items"
+    },
+    "components": {
+      "minecraft:creative_category": {
+        "parent": "itemGroup.search"
+      },
+      "minecraft:display_name": {
+        "value": "item.lpsm_const:acacia_chain"
+      },
+      "minecraft:block_placer": {
+        "block": "lpsm_const:acacia_chain"
+      },
+      "minecraft:icon": {
+        "texture": "lpsm_const:wood_chain",
+        "frame": 0
+      }
+    }
+  }
+}

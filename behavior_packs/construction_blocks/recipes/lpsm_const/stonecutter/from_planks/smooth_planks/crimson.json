@@ -1,0 +1,19 @@
+{
+  "format_version": "1.17.1",
+  "minecraft:recipe_shapeless": {
+    "description": {
+      "identifier": "lpsm_const:stonecutter_smooth_crimson_planks"
+    },
+    "tags": ["stonecutter"],
+    "ingredients": [
+      {
+        "item": "minecraft:crimson_planks"
+      }
+    ],
+    "result": [
+      {
+        "item": "lpsm_const:smooth_crimson_planks"
+      }
+    ]
+  }
+}

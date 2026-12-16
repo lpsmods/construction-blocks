@@ -1,0 +1,29 @@
+{
+  "format_version": "1.17.1",
+  "minecraft:recipe_shaped": {
+    "description": {
+      "identifier": "lpsm_const:pink_globe_stained_glass"
+    },
+    "tags": ["crafting_table"],
+    "group": "globe_stained_glass",
+    "pattern": ["###", "#B#", "###"],
+    "key": {
+      "#": {
+        "item": "minecraft:stained_glass",
+        "data": 6
+      },
+      "B": {
+        "item": "lpsm_const:globe_banner_pattern"
+      }
+    },
+    "result": [
+      {
+        "item": "lpsm_const:pink_globe_stained_glass",
+        "count": 8
+      },
+      {
+        "item": "lpsm_const:globe_banner_pattern"
+      }
+    ]
+  }
+}

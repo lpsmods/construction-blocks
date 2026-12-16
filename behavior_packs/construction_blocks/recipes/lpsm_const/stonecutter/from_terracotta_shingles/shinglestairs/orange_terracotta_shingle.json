@@ -1,0 +1,20 @@
+{
+  "format_version": "1.17.1",
+  "minecraft:recipe_shapeless": {
+    "description": {
+      "identifier": "lpsm_const:stonecutter_orange_terracotta_shingle_stairs"
+    },
+    "tags": ["stonecutter"],
+    "ingredients": [
+      {
+        "item": "lpsm_const:orange_terracotta_shingles"
+      }
+    ],
+    "result": [
+      {
+        "item": "lpsm_const:orange_terracotta_shingle_stairs",
+        "count": 1
+      }
+    ]
+  }
+}
